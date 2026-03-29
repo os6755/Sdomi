@@ -1,0 +1,2 @@
+# Sdomi
+Scrip termux
